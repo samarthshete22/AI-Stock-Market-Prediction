@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+tensorflow
+numpy
+pandas
+scikit-learn
+yfinance
+matplotlib
+pandas-datareader
+newsapi-python
+textblob
+sqlalchemy
+python-multipart
